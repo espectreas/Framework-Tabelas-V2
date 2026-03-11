@@ -1,0 +1,22 @@
+:root{
+    --variavel-gay: #d6bebe;
+}
+
+table {
+    border: 3px dashed var(--variavel-gay);
+    --cor-borda: black;
+    --tipo-borda: solid;
+    --tamanho-borda: 1px;
+    --arredondamento: 0px;
+    border-radius: 20px;
+    padding: 10px;
+    
+}
+
+td {
+    border: var(--tamanho-borda) var(--tipo-borda) var(--cor-borda);
+    width: 100px;
+    height: 100px;
+    border-radius: var(--arredondamento);
+    
+}
